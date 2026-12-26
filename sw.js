@@ -1,4 +1,4 @@
-const CACHE = "scanpro-shell-v5";
+const CACHE = "scanpro-shell-v6";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", event => {
